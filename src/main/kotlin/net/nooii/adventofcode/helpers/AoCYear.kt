@@ -12,5 +12,6 @@ enum class AoCYear(val resourcePath: String) {
     AOC_2022("aoc2022"),
     AOC_2023("aoc2023"),
     AOC_2024("aoc2024"),
-    AOC_2025("aoc2025");
+    AOC_2025("aoc2025"),
+    AOC_2026("aoc2026");
 }

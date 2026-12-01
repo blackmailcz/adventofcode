@@ -3,12 +3,12 @@
 My solution of Advent Of Code puzzles in Kotlin. The aim is to have clear and readable code that executes in reasonable
 time.
 
-## 2026 - 0 ⭐
+## 2026 - 2 ⭐
 
 <details open>
 <summary><i>See details</i></summary>
 
-<picture><img src="readme_images/grayscale/1.png" /></picture>
+[![1.png](readme_images/regular/1.png)](src/main/kotlin/net/nooii/adventofcode/aoc2026/Day1.kt)
 <picture><img src="readme_images/grayscale/2.png" /></picture>
 <picture><img src="readme_images/grayscale/3.png" /></picture>
 <picture><img src="readme_images/grayscale/4.png" /></picture>
