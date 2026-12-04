@@ -3,7 +3,7 @@
 My solution of Advent Of Code puzzles in Kotlin. The aim is to have clear and readable code that executes in reasonable
 time.
 
-## 2026 - 6 ⭐
+## 2026 - 8 ⭐
 
 <details open>
 <summary><i>See details</i></summary>
@@ -11,7 +11,7 @@ time.
 [![1.png](readme_images/regular/1.png)](src/main/kotlin/net/nooii/adventofcode/aoc2026/Day1.kt)
 [![2.png](readme_images/regular/2.png)](src/main/kotlin/net/nooii/adventofcode/aoc2026/Day2.kt)
 [![3.png](readme_images/regular/3.png)](src/main/kotlin/net/nooii/adventofcode/aoc2026/Day3.kt)
-<picture><img src="readme_images/grayscale/4.png" /></picture>
+[![4.png](readme_images/regular/4.png)](src/main/kotlin/net/nooii/adventofcode/aoc2026/Day4.kt)
 <picture><img src="readme_images/grayscale/5.png" /></picture><br/>
 <picture><img src="readme_images/grayscale/6.png" /></picture>
 <picture><img src="readme_images/grayscale/7.png" /></picture>
