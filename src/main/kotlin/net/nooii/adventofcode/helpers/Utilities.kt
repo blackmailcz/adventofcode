@@ -137,8 +137,15 @@ fun LongRange.overlaps(range: LongRange): Boolean {
  * Computes intersection of two ranges. Ranges must overlap [overlaps]. More effective than [LongRange.intersect].
  */
 fun LongRange.fastIntersect(range: LongRange): LongRange {
+    return fastIntersectOrNull(range) ?: throw IllegalArgumentException("Ranges do not overlap")
+}
+
+/**
+ * Computes intersection of two ranges. Returns null if the ranges do not overlap. More effective than [LongRange.intersect].
+ */
+fun LongRange.fastIntersectOrNull(range: LongRange): LongRange? {
     if (!this.overlaps(range)) {
-        throw IllegalArgumentException("Ranges do not overlap")
+        return null
     }
     return LongRange(max(first, range.first), min(last, range.last))
 }
@@ -154,6 +161,22 @@ fun LongRange.fastCut(range: LongRange): List<LongRange> {
         range.last >= last -> listOf(LongRange(this.first, range.first - 1))
         else -> listOf(LongRange(this.first, range.first - 1), LongRange(range.last + 1, this.last))
     }
+}
+
+/**
+ * Merges a list of ranges into a possibly smaller list.
+ */
+fun List<LongRange>.merge(): List<LongRange> {
+    val merged = mutableListOf<LongRange>()
+    for (range in this.sortedBy { it.first }) {
+        val last = merged.lastOrNull()
+        if (last != null && range.first <= last.last + 1) {
+            merged[merged.lastIndex] = LongRange(last.first, maxOf(last.last, range.last))
+        } else {
+            merged += range
+        }
+    }
+    return merged
 }
 
 /**
