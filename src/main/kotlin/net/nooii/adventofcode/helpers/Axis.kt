@@ -16,4 +16,11 @@ enum class Axis {
     fun rotate(): Axis {
         return if (this == HORIZONTAL) VERTICAL else HORIZONTAL
     }
+
+    fun directions(): Set<PointDirection> {
+        return when (this) {
+            HORIZONTAL -> setOf(PointDirection.LEFT, PointDirection.RIGHT)
+            VERTICAL -> setOf(PointDirection.UP, PointDirection.DOWN)
+        }
+    }
 }
